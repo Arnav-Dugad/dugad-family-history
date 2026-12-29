@@ -51,6 +51,7 @@ nav{scrollbar-width:none;display:flex;gap:6px 24px;overflow-x:auto;padding-botto
 .men svg{width:100%}
 .big{font-size:clamp(52px,8vw,92px);color:var(--redink)}
 .tl{list-style:none;margin:0;padding:0}.tl li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 0;border-top:2px solid var(--line)}.tl b{font:400 23px/1.25 "Rozha One",serif;color:var(--redink)}
+.names li{grid-template-columns:172px minmax(0,1fr)}
 /* map */
 .map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
 .map svg{width:100%;height:auto;display:block}
@@ -73,13 +74,13 @@ table{width:100%;border-collapse:collapse;margin-top:24px}th,td{text-align:start
 .src li{padding-bottom:9px}.src{padding-left:1.3em;margin:20px 0 0}.src a{overflow-wrap:anywhere}
 footer{padding:28px max(5vw,16px)}
 @media(max-width:820px){.hg,.two,.map,.go{grid-template-columns:minmax(0,1fr)}.gen{grid-template-columns:minmax(0,1fr);gap:14px}.stick{position:static}.ask ol{columns:1}.cloth ol{padding-inline:62px 54px}.needle{left:58px}}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-top:2px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.men{grid-template-columns:repeat(13,minmax(0,1fr))}}
+@media(max-width:600px){.names li{grid-template-columns:minmax(0,1fr);gap:2px}.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-top:2px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.men{grid-template-columns:repeat(13,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="band hero red"><div class="in">
-<nav aria-label="Sections"><a href="#line">The line</a><a href="#malhargarh">Malhargarh</a><a href="#map">Dugads in 1934</a><a href="#clan">Clan stories</a><a href="#ask">What to ask</a><a href="#sources">Sources</a></nav>
+<nav aria-label="Sections"><a href="#line">The line</a><a href="#malhargarh">Malhargarh</a><a href="#mandsaur">Mandsaur</a><a href="#map">Dugads in 1934</a><a href="#clan">Clan stories</a><a href="#ask">What to ask</a><a href="#sources">Sources</a></nav>
 <div class="hg">
 <div>
 <div class="dev" lang="hi">दुगड़ परिवार</div>
@@ -112,13 +113,13 @@ footer{padding:28px max(5vw,16px)}
 
 <section class="band" id="line"><div class="in">
 <h2>The direct line, generation by generation</h2>
-<p class="lead">Names come from the family’s own tree and what Arnav has been told. No outside record of these ancestors has been found yet. Birth dates marked “estimate” count back 25 years a generation from Mahendra’s birth in the 1940s. They could be out by 25 years for Chaturbhuj, less for the later names.</p>
+<p class="lead">Names come from the family’s own tree and what Arnav has been told. No outside record of these ancestors has been found, even after a search of more than 900 digitised Jain books in December 2026. Birth dates marked “estimate” count back 25 years a generation from Mahendra’s birth in the 1940s. They could be out by 25 years for Chaturbhuj, less for the later names.</p>
 <div class="gens" id="gens"></div>
 </div></section>
 
 <section class="band pink" id="malhargarh"><div class="in">
 <h2>Malhargarh, the town they remember</h2>
-<p class="lead">Malhargarh stands between Mandsaur and Neemuch in Madhya Pradesh, on the Ratlam–Chittorgarh railway. It is said to have been founded by Malhar Rao Holkar. Chagan Lal’s Malhargarh was not British India: it was ruled by the Nawab of Jaora.</p>
+<p class="lead">Malhargarh stands between Mandsaur and Neemuch in Madhya Pradesh, on the Ratlam–Chittorgarh railway. It is named after Malhar Rao Holkar, and it was his wife who chose the name. Chagan Lal’s Malhargarh was not British India: it was ruled by the Nawab of Jaora.</p>
 <div class="two" style="margin-top:44px">
 <div>
 <div class="big">1 in 25</div>
@@ -126,19 +127,38 @@ footer{padding:28px max(5vw,16px)}
 <div class="men" id="men" role="img" aria-label="One figure in twenty-five highlighted"></div>
 <p class="small">Imperial Gazetteer of India, 1908. The state had 84,202 people.</p>
 <h3 style="margin-top:32px">Cotton country</h3>
-<p style="margin-top:8px">The land was mostly rich black cotton soil. Cotton and jowar each covered 49 square miles, and poppy for the opium trade covered 18. Most people spoke Malwi. A cloth business would fit this setting, though no record of the family’s shop has been found.</p>
+<p style="margin-top:8px">The land was mostly rich black cotton soil. Cotton and jowar each covered 49 square miles, and poppy for the opium trade covered 18. Most people spoke Malwi. </p>
+<h3 style="margin-top:32px">Who kept the shops</h3>
+<p style="margin-top:8px">The state’s 1908 gazetteer says trade in Jaora was run by “Oswal Banias of Malwa” and Agarwals from Shekhawati, who dealt “chiefly in grain, cotton, opium and cloths”. The Dugads are Oswals, so a cloth shop fits well. No record of the family’s own shop has been found.</p>
 </div>
 <ol class="tl">
+<li><b>1700s</b><span>Gautama Bai, wife of Malhar Rao Holkar, receives half of the Budha estate from her brother. She names its main town Malhargarh after her husband. Her brother’s capital becomes Narayangarh.</span></li>
+<li><b>1810</b><span>Holkar’s unpaid soldiers fall on Malhargarh, then held by Ghafur Khan, and live off its land.</span></li>
 <li><b>1818</b><span>The Treaty of Mandsaur confirms Malhargarh as part of the new Jaora State, under Nawab Ghafur Khan.</span></li>
 <li><b>1890</b><span>Long-running disputes between the Thakurs of Malhargarh and the Nawab’s court last until about this year.</span></li>
 <li><b>1899–1900</b><span>A severe famine. The state loses 29% of its people over the decade.</span></li>
+<li><b>1901</b><span>The census counts 2,000 people in the town, in 450 occupied houses.</span></li>
+<li><b>About 1906</b><span>The Jain monk Chauthmal, of the Sthanakvasi tradition, stays some days because the townspeople press him to. He passes through again in later years.</span></li>
 <li><b>1908</b><span>The Imperial Gazetteer lists Malhargarh as one of Jaora’s seven districts, with its own revenue officer.</span></li>
 <li><b>1940s</b><span>Mahendra Dugad is born, in the last years of the Nawab’s rule.</span></li>
 <li><b>1948</b><span>Jaora State comes to an end after independence. The area is now in Madhya Pradesh.</span></li>
+<li><b>About 1964</b><span>The town’s Jain sangh hosts the ordination of a young monk, Narendra Muni.</span></li>
 <li><b>Later</b><span>Mahendra leaves Malhargarh for the city. The year is not yet known.</span></li>
 </ol>
 </div>
 <p class="small" style="margin-top:28px">Another Malhargarh lies near Mungaoli, further east in the same state. This page assumes the one near Mandsaur. Mahendra can confirm it.</p>
+</div></section>
+
+<section class="band" id="mandsaur"><div class="in two">
+<div><h2>The Dugads next door, in Mandsaur</h2>
+<p class="lead">Mandsaur is the nearest large town, about 25 km from Malhargarh. A Dugad family of merchants lived there in the same years as Jadav Chand and Nathu Lal. This is the closest match found so far.</p>
+<p style="margin-top:16px">No record says the two families were related. The same clan name, so close by, makes it the first thing to ask Mahendra about.</p></div>
+<ul class="tl names">
+<li><b>Tarachand</b><span>One of the leading merchants of Mandsaur. He was rich, had no children, and hoped to adopt the boy Hiralal. The book also calls him Hiralal’s grandfather, so he was probably an elder of the wider family.</span></li>
+<li><b>Lakshmichand</b><span>His wife was Hagam Kunwar. Two of their children, Kanchan and Pannalal, died young. She died about 1914.</span></li>
+<li><b>Hiralal</b><span>Their son, born in Mandsaur in January 1908. He and his father became Sthanakvasi monks together at Rampura in January 1923. He rose to the rank of Pravartak.</span></li>
+<li><b>Ratanlal</b><span>Also of Mandsaur. His son became the monk Basantlal at Ratlam on 21 February 1940.</span></li>
+</ul>
 </div></section>
 
 <section class="band ind" id="map"><div class="in">
@@ -165,16 +185,17 @@ footer{padding:28px max(5vw,16px)}
 <h2>How the clan says it began</h2>
 <p class="lead">Dugad, also written Dugar or Duggad, is a clan of the Oswal Jains of Rajasthan. The shared tradition tells of two brothers of Chauhan Rajput descent, Dugar and Sugad. Their family became Jain and the clan took Dugar’s name. The tellings disagree on almost everything else.</p>
 <table class="stack"><thead><tr><th>Who tells it</th><th>What happened</th><th>When</th></tr></thead><tbody>
-<tr><td>Mahajan Vansh Muktavali, 1921</td><td>The monk Jinchandra Suri calmed an angry temple spirit at Aghat in Mewar, and both brothers became Jain.</td><td>About 1160</td></tr>
+<tr><td>Mahajan Vansh Muktavali, 1921</td><td>The monk Jinchandra Suri calmed an angry temple spirit at Aghat in Mewar, and both brothers became Jain. He promised that the serpent god Nagdev would guard their line.</td><td>About 1160</td></tr>
 <tr><td>Oswal Jati ka Itihas, 1934</td><td>Raja Mahipal, an ancestor, was converted by Jinvallabh Suri. The brothers came a few generations later.</td><td>Mahipal’s son is dated 838</td></tr>
 <tr><td>J. P. Krishnanathan</td><td>The brothers were moved by Sidhchandra Suri around a pilgrimage from Aghat to Shatrunjaya.</td><td>Not given</td></tr>
 <tr><td>Jabarmal Dugar</td><td>Dugardas, son of Deoraj Chauhan of Osian, became Jain.</td><td>About 1065 or 1165</td></tr>
 </tbody></table>
 <div class="two st">
-<div><h3>The oldest dated trace</h3><p>An inscription on a metal image in the Jain temple at Patna, from about 1429, names Shah Udaysingh, Mula Shah and Shah Nagraj of the Dugad clan.</p></div>
-<div><h3>The family goddess</h3><p>Wikipedia’s account names Suswani Mata, whose temple is at Morkhana near Bikaner. Another account gives Ashapura Mata of Nadol. Which one your family honours is a real clue to its branch.</p></div>
-<div><h3>Sacheti, Shanibai’s birth clan</h3><p>Also written Sancheti, and counted among the 18 original Oswal clans. Tradition says a Chauhan prince of Delhi, thought dead from a snakebite, was revived by Vardhman Suri. The name is linked to <i>sachet</i>, “awakened”.</p></div>
-<div><h3>Pokharna, Saroj’s birth clan</h3><p>Usually written Pokarna. Tradition says Sakat Singh, a Rathore, leapt into Pushkar lake to save a widow from a crocodile. A Jain monk saved them both, and the clan took its name from Pushkar. Saroj’s father was Ghewar Chand Pokharna.</p></div>
+<div><h3>The oldest dated trace</h3><p>About 1423, Viradhaval of the Dugad clan, son of Rupa and Mohilhi, had an image of Adinath made for his wife Vamahi. It is kept in a temple in Bikaner. At least four more Dugad images follow by 1430, including one at Patna.</p></div>
+<div><h3>Customs to look for</h3><p>The Muktavali says many Dugads still keep Nag Panchami, and that all Dugads honour the Dada Gurus. If your family does either, it is a link to this old tradition.</p></div>
+<div><h3>The family goddess</h3><p>Two names come up, and one account explains both. Ashapura Mata is given as the Dugads’ own goddess. Suswani Mata of Morkhana was born a Surana and betrothed into a Dugad family, so Dugads also take children there for their first haircut. Others call Suswani the clan goddess.</p></div>
+<div><h3>Sacheti, Shanibai’s birth clan</h3><p>Also written Sancheti, and counted among the 18 original Oswal clans. Tradition says a Chauhan prince of Delhi, thought dead from a snakebite, was revived by Vardhman Suri. The name is linked to <i>sachet</i>, “awakened”. Clans of this group honour Sachiyaya Mata of Osian.</p></div>
+<div><h3>Pokharna, Saroj’s birth clan</h3><p>Usually written Pokarna. Tradition says Sakat Singh, a Rathore, leapt into Pushkar lake to save a widow from a crocodile. A Jain monk saved them both, and the clan took its name from Pushkar. Older clan lists disagree: they make Pokarna a branch of Morakh, one of the 18 original clans. Saroj’s father was Ghewar Chand Pokharna.</p></div>
 </div></div></section>
 
 <section class="band ask" id="ask"><div class="in">
@@ -184,19 +205,22 @@ footer{padding:28px max(5vw,16px)}
 <li>Do you know anything about Chaturbhuj, Kaluram or Jadav Chand? Who told you their names?</li>
 <li>Who was the first Dugad to live in Malhargarh, and which village did he come from?</li>
 <li>Is it the Malhargarh between Mandsaur and Neemuch?</li>
+<li>Were we related to the Dugads of Mandsaur: Tarachand, Lakshmichand or Ratanlal? Did anyone speak of a relative who became the monk Hiralal?</li>
+<li>Are there still Dugads or Duggads in Malhargarh, and how are they related to us?</li>
 <li>Did Nathu Lal and Chagan Lal have brothers and sisters? Where are those families now?</li>
 <li>What was the shop called, where did it stand, and what did it sell?</li>
 <li>When were Nathu Lal and Chagan Lal born, and when did they die?</li>
 <li>What was Inder Bai’s family name before marriage, and her home town?</li>
 <li>Which goddess does the family honour, and where is her temple?</li>
-<li>Did a Bhat or other genealogist ever visit to write down births and marriages?</li>
+<li>Does the family keep Nag Panchami, or visit a Dadabari? Is it Sthanakvasi, Mandirmargi or Terapanthi?</li>
+<li>Did a Mahatma, Kulguru or Bhat ever visit to write down births and marriages? Where did he come from?</li>
 <li>When did you leave Malhargarh, and why?</li>
 <li>Are there old wedding cards, account books, house papers or photographs?</li>
 </ol>
 <button class="btn" id="copy" type="button">Copy the questions</button> <span id="done" role="status"></span>
 <div class="go">
-<div><h3>Clan genealogists</h3><p>Some Rajasthani families had Bhats who kept handwritten family registers. If one served the Dugads of Malhargarh, that book could name many generations.</p></div>
-<div><h3>Malhargarh itself</h3><p>Ask at the Jain sangh, and at the tehsil office for old house and land papers in the names Jadav Chand, Nathu Lal and Chagan Lal Dugad.</p></div>
+<div><h3>Clan genealogists</h3><p>A book of about 1926 says Dugad family registers were written by Tapagachh <i>mahatmas</i> based at Nagaur, Balunda, Pandu and Kharadi. Sacheti and Pokarna registers were kept by Kamalagachh mahatmas at Nagaur, Bikaner, Merta, Pali and other towns. If a register survives, it could name many generations.</p></div>
+<div><h3>Malhargarh and Mandsaur</h3><p>Business listings still show the name in Malhargarh, now spelt Duggad (दुग्गड़). Ask there and at both towns’ Jain sanghs. The tehsil office may hold old house and land papers for Jadav Chand, Nathu Lal and Chagan Lal.</p></div>
 <div><h3>Pilgrimage registers</h3><p>Priests at Haridwar keep registers by family and home town. They mostly cover Hindu families, so ask first whether yours ever went.</p></div>
 </div></div></section>
 
@@ -205,9 +229,17 @@ footer{padding:28px max(5vw,16px)}
 <p class="lead">The Gazetteer is a government reference work of its time. The 1934 book was compiled from what families reported, and was read here from a machine-made text that contains errors, so check names against its page images. Clan origin stories are tradition.</p>
 <ol class="src">
 <li>Family tree on Geni and recollections, supplied by Arnav Dugad, December 2026.</li>
-<li><a href="https://jainqq.org/booktext/Oswal_Jati_Ka_Itihas/032675">Oswal Jati ka Itihas</a>, August 1934. Scan pages 250, 926–966, 1223, 1360 and 1394.</li>
+<li><a href="https://jainqq.org/booktext/Oswal_Jati_Ka_Itihas/032675">Oswal Jati ka Itihas</a>, August 1934. Scan pages 51, 250, 926–966, 1223, 1360 and 1394.</li>
 <li><a href="https://www.burmalibrary.org/docs20/Imperial_Gazetteer_of_India-Vol.14-1908-ia-to.pdf">Imperial Gazetteer of India, volume 14</a>, 1908. Jaora State, pages 62–65.</li>
-<li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Malhargarh">Malhargarh</a>, <a href="https://en.wikipedia.org/wiki/Jaora_State">Jaora State</a>, <a href="https://en.wikipedia.org/wiki/Dugar">Dugar</a> (which cites Mahajan Vansh Muktavali), <a href="https://en.wikipedia.org/wiki/Hindu_genealogy_registers_at_Haridwar">Haridwar registers</a>.</li>
+<li>C. E. Luard, <a href="https://archive.org/details/in.ernet.dli.2015.35238">Western States (Malwa) Gazetteer</a>, 1908. Jaora State, pages 181–219. Trade is on page 198, the town of Malhargarh on page 218.</li>
+<li>John Malcolm, <a href="https://archive.org/details/dli.ministry.04247">A Memoir of Central India</a>, volume 1, footnotes in the chapter on the Holkar family. For the naming of Malhargarh and the events of 1810.</li>
+<li><a href="https://jainqq.org/booktext/Munidwaya_Abhinandan_Granth/012006">Munidwaya Abhinandan Granth</a>, a tribute volume from Jaora, scan pages 114–117, and <a href="https://jainqq.org/booktext/Pratapmuni_Abhinandan_Granth/010734">Pratapmuni Abhinandan Granth</a>, scan pages 54, 86, 92 and 96. For the Dugads of Mandsaur and the Malhargarh ordination. Tribute books praise their subjects.</li>
+<li><a href="https://jainqq.org/booktext/Jain_Divakar_Smruti_Granth/012021">Jain Divakar Smruti Granth</a>, scan pages 60, 63 and 70. For Chauthmal at Malhargarh.</li>
+<li><a href="https://jainqq.org/booktext/Mahajan_Vansh_Muktavali/032488">Mahajan Vansh Muktavali</a> by Yati Ramlal, scan pages 89–90. For the clan story and customs.</li>
+<li><a href="https://jainqq.org/booktext/Jain_Jati_Nirnay_Prathamank_Athva_Mahajanvansh_Muktavaliki_Samalochana/034521">Jain Jati Nirnay</a> by Muni Gyansundar, about 1926, scan pages 87–92. For the genealogists. He was arguing one side of a dispute between Jain orders.</li>
+<li><a href="https://jainqq.org/booktext/Bikaner_Jain_Lekh_Sangraha/009684">Bikaner Jain Lekh Sangrah</a>, inscription 667, scan page 251, and <a href="https://jainqq.org/booktext/Jain_Lekh_Sangraha_Part_1/009678">Jain Lekh Sangrah, part 1</a>, inscription 274, scan page 113.</li>
+<li><a href="https://www.missionkuldevi.in/2016/11/suswani-mata-temple-morkhana-history-hindi/">Mission Kuldevi on Suswani Mata</a>, for the goddess accounts.</li>
+<li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Malhargarh">Malhargarh</a>, <a href="https://en.wikipedia.org/wiki/Jaora_State">Jaora State</a>, <a href="https://en.wikipedia.org/wiki/Dugar">Dugar</a>, <a href="https://en.wikipedia.org/wiki/Hindu_genealogy_registers_at_Haridwar">Haridwar registers</a>.</li>
 <li>Oswals.net: <a href="https://oswals.net/gotras/dugar-sugar">Dugar</a>, <a href="https://oswals.net/gotras/sancheti">Sancheti</a>, <a href="https://oswals.net/gotras/pokarna">Pokarna</a>.</li>
 <li><a href="https://praveengupta2010.blogspot.com/2020/04/dugar-sugad-jain-vaishya.html">Community blog on Dugar and Sugad</a>, for the Ashapura Mata account.</li>
 </ol></div></section>
@@ -232,7 +264,7 @@ const P=(a,o)=>[(o-64.5)*.92718*20,(36-a)*20];
 // name, lat, lon of settlement, text, route of earlier homes
 const F=[
 ["Malwa, closest to home"],
-["Namli, near Ratlam",23.46,75.05,"From Nagaur by way of Jalor. They became known as Kothari. Jawaharchand, born about 1824, was Diwan of Ratlam State. Roughly 90 km south of Malhargarh.",[[27.2,73.73],[25.35,72.62]]],
+["Namli, near Ratlam",23.46,75.05,"From Nagaur by way of Jalor. They became known as Kothari. Ballu Dugad came to Malwa in the early 1700s, after his father died in battle about 1714. He is the earliest Dugad found in Malwa. Jawaharchand, born about 1824, was Diwan of Ratlam State. Roughly 90 km south of Malhargarh.",[[27.2,73.73],[25.35,72.62]]],
 ["Maharashtra"],
 ["Nyaydongri and Takli",20.43,74.9,"Hukmichand’s descendants, from Kuchera. Traders and moneylenders.",[[26.98,73.97]]],
 ["Amravati",20.93,77.75,"Bherudan came as a child and died about 1888. The family was called Fatehpuria.",[]],
